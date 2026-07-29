@@ -1,8 +1,8 @@
-Este proyecto utiliza datos de World Bank Open Data (Banco Mundial).
+This project uses data from World Bank Open Data.
 
-Fuente: https://data.worldbank.org
+Source: https://data.worldbank.org
 API: https://api.worldbank.org/v2/
-Licencia: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
 https://creativecommons.org/licenses/by/4.0/
 
-El Banco Mundial no respalda este trabajo.
+The World Bank does not endorse this work.

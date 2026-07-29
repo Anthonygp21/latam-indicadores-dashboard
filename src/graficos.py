@@ -1,4 +1,4 @@
-"""Funciones de graficos interactivos con Plotly."""
+"""Interactive chart functions built with Plotly."""
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -7,8 +7,8 @@ import plotly.graph_objects as go
 def grafico_tendencia(df: pd.DataFrame) -> go.Figure:
     fig = px.line(df.sort_values("anio"), x="anio", y="valor", color="pais",
                   markers=True)
-    fig.update_layout(xaxis_title="Anio", yaxis_title="Valor",
-                      legend_title="Pais", hovermode="x unified",
+    fig.update_layout(xaxis_title="Year", yaxis_title="Value",
+                      legend_title="Country", hovermode="x unified",
                       margin=dict(l=10, r=10, t=30, b=10))
     return fig
 
@@ -17,7 +17,7 @@ def grafico_ranking(df: pd.DataFrame, anio: int) -> go.Figure:
     d = df[df["anio"] == anio].sort_values("valor", ascending=True)
     fig = px.bar(d, x="valor", y="pais", orientation="h", color="valor",
                  color_continuous_scale="Viridis")
-    fig.update_layout(xaxis_title="Valor", yaxis_title="",
+    fig.update_layout(xaxis_title="Value", yaxis_title="",
                       coloraxis_showscale=False,
                       margin=dict(l=10, r=10, t=30, b=10))
     return fig

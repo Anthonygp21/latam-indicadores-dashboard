@@ -7,23 +7,23 @@ BASE = Path(__file__).resolve().parent.parent
 OUT = BASE / "data" / "indicadores_latam.csv"
 
 PAISES = {
-    "ARG": "Argentina", "BOL": "Bolivia", "BRA": "Brasil", "CHL": "Chile",
+    "ARG": "Argentina", "BOL": "Bolivia", "BRA": "Brazil", "CHL": "Chile",
     "COL": "Colombia", "CRI": "Costa Rica", "CUB": "Cuba",
-    "DOM": "Republica Dominicana", "ECU": "Ecuador", "SLV": "El Salvador",
+    "DOM": "Dominican Republic", "ECU": "Ecuador", "SLV": "El Salvador",
     "GTM": "Guatemala", "HND": "Honduras", "MEX": "Mexico", "NIC": "Nicaragua",
     "PAN": "Panama", "PRY": "Paraguay", "PER": "Peru", "URY": "Uruguay",
     "VEN": "Venezuela",
 }
 
 INDICADORES = {
-    "NY.GDP.PCAP.CD": "PIB per capita (USD)",
-    "NY.GDP.MKTP.KD.ZG": "Crecimiento del PIB (%)",
-    "SP.POP.TOTL": "Poblacion total",
-    "SP.DYN.LE00.IN": "Esperanza de vida (anios)",
-    "SL.UEM.TOTL.ZS": "Desempleo (%)",
-    "FP.CPI.TOTL.ZG": "Inflacion (%)",
-    "IT.NET.USER.ZS": "Usuarios de internet (%)",
-    "EN.GHG.CO2.PC.CE.AR5": "Emisiones de CO2 per capita (t)",
+    "NY.GDP.PCAP.CD": "GDP per Capita (USD)",
+    "NY.GDP.MKTP.KD.ZG": "GDP Growth (%)",
+    "SP.POP.TOTL": "Total Population",
+    "SP.DYN.LE00.IN": "Life Expectancy (years)",
+    "SL.UEM.TOTL.ZS": "Unemployment (%)",
+    "FP.CPI.TOTL.ZG": "Inflation (%)",
+    "IT.NET.USER.ZS": "Internet Users (%)",
+    "EN.GHG.CO2.PC.CE.AR5": "CO2 Emissions per Capita (t)",
 }
 
 
